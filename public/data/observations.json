@@ -1,10 +1,10 @@
 {
   "version": 2,
   "lastGood": {
-    "value": 11.4,
-    "observedAt": "2026-12-03T06:30:00+09:00",
-    "fetchedAt": "2026-12-02T21:37:27.508Z",
-    "kstDate": "2026-12-03",
+    "value": 7.6,
+    "observedAt": "2026-12-04T10:00:00+09:00",
+    "fetchedAt": "2026-12-04T01:05:22.852Z",
+    "kstDate": "2026-12-04",
     "sourceId": "open-meteo-daegu",
     "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=35.8714&longitude=128.6014&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&timezone=Asia%2FSeoul&forecast_days=7",
     "unit": "°C",
@@ -666,6 +666,16 @@
       "observedAt": "2026-12-03T06:30:00+09:00",
       "fetchedAt": "2026-12-02T21:37:27.508Z",
       "kstDate": "2026-12-03",
+      "sourceId": "open-meteo-daegu",
+      "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=35.8714&longitude=128.6014&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&timezone=Asia%2FSeoul&forecast_days=7",
+      "unit": "°C",
+      "kind": "real"
+    },
+    {
+      "value": 7.6,
+      "observedAt": "2026-12-04T10:00:00+09:00",
+      "fetchedAt": "2026-12-04T01:05:22.852Z",
+      "kstDate": "2026-12-04",
       "sourceId": "open-meteo-daegu",
       "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=35.8714&longitude=128.6014&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&timezone=Asia%2FSeoul&forecast_days=7",
       "unit": "°C",
