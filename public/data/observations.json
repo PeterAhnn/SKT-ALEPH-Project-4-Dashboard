@@ -1,10 +1,10 @@
 {
   "version": 2,
   "lastGood": {
-    "value": 8,
-    "observedAt": "2026-12-05T16:45:00+09:00",
-    "fetchedAt": "2026-12-05T07:45:27.692Z",
-    "kstDate": "2026-12-05",
+    "value": 13.4,
+    "observedAt": "2026-12-06T16:30:00+09:00",
+    "fetchedAt": "2026-12-06T07:32:33.422Z",
+    "kstDate": "2026-12-06",
     "sourceId": "open-meteo-daegu",
     "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=35.8714&longitude=128.6014&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&timezone=Asia%2FSeoul&forecast_days=7",
     "unit": "°C",
@@ -686,6 +686,16 @@
       "observedAt": "2026-12-05T16:45:00+09:00",
       "fetchedAt": "2026-12-05T07:45:27.692Z",
       "kstDate": "2026-12-05",
+      "sourceId": "open-meteo-daegu",
+      "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=35.8714&longitude=128.6014&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&timezone=Asia%2FSeoul&forecast_days=7",
+      "unit": "°C",
+      "kind": "real"
+    },
+    {
+      "value": 13.4,
+      "observedAt": "2026-12-06T16:30:00+09:00",
+      "fetchedAt": "2026-12-06T07:32:33.422Z",
+      "kstDate": "2026-12-06",
       "sourceId": "open-meteo-daegu",
       "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=35.8714&longitude=128.6014&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&timezone=Asia%2FSeoul&forecast_days=7",
       "unit": "°C",
